@@ -37,24 +37,23 @@ Here are some ideas to get you started:
 
 ## 🛠️ 技术栈
 
-<div align="center">
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,spring,mysql,maven,vue,ts,vite,git&amp;theme=dark&amp;perline=8" alt="Java、Spring、MySQL、Maven、Vue、TypeScript、Vite、Git" />
+  </a>
+</p>
 
-<!-- 图标行 -->
-[![My Skills](https://skillicons.dev/icons?theme=dark&perline=9&i=js,java,python,html,css,tailwind,vue,spring,springboot,mysql,redis,git)](https://skillicons.dev)
+| 方向 | 技术 |
+| --- | --- |
+| **Java 后端** | Java 17 · Spring Boot 3 · Spring MVC · JWT · Knife4j |
+| **微服务** | Spring Cloud Alibaba · Nacos · Spring Cloud Gateway |
+| **数据持久化** | MySQL · MyBatis-Plus |
+| **前端开发** | Vue 3 · TypeScript · Naive UI · Pinia · UnoCSS |
+| **开发工具与环境** | Maven · Vite+ · pnpm · Git · Linux |
+| **其他技术** | JavaScript · Python · HTML5 · CSS3 · Tailwind CSS · Redis |
 
-<!-- 语言 -->
-**JavaScript · Java SE · Python · Linux**
+> [**EAMS 教培管理系统**](https://github.com/3Mz-df/-Education-Agency-Management-System) 。
 
-<!-- 前端 -->
-**HTML5 · CSS3 · Tailwind CSS · Vue.js**
-
-<!-- 后端 -->
-**Spring Framework · Spring MVC · Spring Data · Spring Boot · MyBatis · Spring Cloud Alibaba**
-
-<!-- 数据库与运维 -->
-**MySQL · Redis · Git**
-
-</div>
 <br>
 
 ## 📊 GitHub 统计
