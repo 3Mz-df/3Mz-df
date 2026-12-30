@@ -50,14 +50,6 @@ Here are some ideas to get you started:
   <img src="https://skillicons.dev/icons?i=vite,pnpm,git,linux,js,py,html,css,tailwind,redis&amp;theme=dark" alt="Vite、pnpm、Git、Linux、JavaScript、Python、HTML、CSS、Tailwind CSS、Redis" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Spring%20Cloud%20Alibaba-30363D?style=flat-square" alt="Spring Cloud Alibaba" />
-  <img src="https://img.shields.io/badge/Spring%20Cloud%20Gateway-30363D?style=flat-square" alt="Spring Cloud Gateway" />
-  <img src="https://img.shields.io/badge/MyBatis--Plus-30363D?style=flat-square" alt="MyBatis-Plus" />
-  <img src="https://img.shields.io/badge/Knife4j-30363D?style=flat-square" alt="Knife4j" />
-  <img src="https://img.shields.io/badge/Naive%20UI-30363D?style=flat-square" alt="Naive UI" />
-</p>
-
 | 方向 | 技术 |
 | :--- | :--- |
 | **Java 后端** | Java 17 · Spring Boot 3 · Spring MVC · JWT · Knife4j |
