@@ -37,14 +37,12 @@ Here are some ideas to get you started:
 
 ## 🛠️ 技术栈
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,mysql,maven,vue,ts,vite,git&amp;theme=dark&amp;perline=8" alt="Java、Spring、MySQL、Maven、Vue、TypeScript、Vite、Git" />
-  </a>
-</p>
+<div align="center">
+
+[![Java、Spring、MySQL、Maven、Vue、TypeScript、Vite、Git](https://skillicons.dev/icons?i=java,spring,mysql,maven,vue,ts,vite,git&theme=dark&perline=8)](https://skillicons.dev)
 
 | 方向 | 技术 |
-| --- | --- |
+| :--- | :--- |
 | **Java 后端** | Java 17 · Spring Boot 3 · Spring MVC · JWT · Knife4j |
 | **微服务** | Spring Cloud Alibaba · Nacos · Spring Cloud Gateway |
 | **数据持久化** | MySQL · MyBatis-Plus |
@@ -52,7 +50,9 @@ Here are some ideas to get you started:
 | **开发工具与环境** | Maven · Vite+ · pnpm · Git · Linux |
 | **其他技术** | JavaScript · Python · HTML5 · CSS3 · Tailwind CSS · Redis |
 
-> [**EAMS 教培管理系统**](https://github.com/3Mz-df/-Education-Agency-Management-System) 。
+个人项目（开发阶段）：[**EAMS 教培管理系统**](https://github.com/3Mz-df/-Education-Agency-Management-System)
+
+</div>
 
 <br>
 
